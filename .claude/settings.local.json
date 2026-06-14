@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./mvnw compile *)",
+      "Bash(nc -zv localhost 3306)",
+      "Bash(mysql --version)",
+      "Bash(./mvnw spring-boot:run)",
+      "Bash(tee /tmp/imp-boot.log)",
+      "Bash(tail -40 /tmp/imp-boot.log)",
+      "Bash(lsof -nP -iTCP:8080 -sTCP:LISTEN)",
+      "Bash(mysql -uroot -proot1234 imp -e ' *)",
+      "Bash(mysql -uroot -proot1234 -e \"SHOW DATABASES;\")",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(echo \"=== File on disk at IMP/frontend/src/views/AssetListView.vue ===\" && head -25 /Users/facilio/Documents/ResortOps/IMP/frontend/src/views/AssetListView.vue 2>&1 && echo \"\" && echo \"=== Searching for ALL AssetListView.vue files anywhere ===\" && find /Users/facilio/Documents/ResortOps -name \"AssetListView.vue\" -not -path \"*/node_modules/*\" 2>&1 && echo \"\" && echo \"=== Stat with timestamp ===\" && stat /Users/facilio/Documents/ResortOps/IMP/frontend/src/views/AssetListView.vue)",
+      "Bash(./mvnw -q compile)",
+      "Bash(lsof -iTCP:8080 -sTCP:LISTEN)",
+      "Bash(./mvnw -o clean compile)",
+      "Bash(./mvnw -o -q compile)",
+      "Bash(./mvnw -o -q test-compile)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(./mvnw -q -DskipTests compile)",
+      "Bash(./mvnw -DskipTests compile)",
+      "Bash(echo \"BUILD EXIT: $?\")",
+      "Read(//tmp/**)",
+      "Bash(command -v mysql)",
+      "Bash(mysql -u root -proot1234 -N -e ' *)",
+      "Bash(VURL='jdbc:mysql://localhost:3306/imp_verify?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=UTF-8' && ./mvnw -q -DskipTests spring-boot:run -Dspring-boot.run.arguments=\"--spring.datasource.url=$VURL\" > /tmp/imp_run.log 2>&1)",
+      "Bash(ls -la /Users/facilio/Documents/ResortOps/)"
+    ]
+  }
+}
