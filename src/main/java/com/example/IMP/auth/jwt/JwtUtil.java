@@ -40,7 +40,7 @@ public class JwtUtil {
             .claim("email", email)
             .issuedAt(new Date(now))
             .expiration(new Date(now + expirationMs))
-            .signWith(key)
+            .signWith(key, Jwts.SIG.HS256)   // pin HS256 for a deterministic header
             .compact();
     }
 
